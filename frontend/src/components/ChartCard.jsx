@@ -25,7 +25,9 @@ function CustomTooltip({ active, payload, label }) {
 }
 
 export default function ChartCard({ data }) {
-  const filtered = (data || []).filter(d => d.revenue > 0 || d.netIncome !== 0)
+  // Quarters with missing figures stay in, so they show as a gap
+  const rows    = data || []
+  const hasData = rows.some(d => d.revenue != null || d.netIncome != null)
 
   return (
     <div
@@ -40,10 +42,11 @@ export default function ChartCard({ data }) {
         </div>
         <p className="text-[10px] text-gray-400 mb-3">Total income vs. profit over the last 4 quarters</p>
 
-        <div style={{ height: 240 }}>
+        {!hasData && <p className="text-xs text-gray-400">Quarterly figures: N/A</p>}
+        {hasData && <div style={{ height: 240 }}>
           <ResponsiveContainer width="100%" height={240}>
             <BarChart
-              data={filtered}
+              data={rows}
               barGap={3}
               barCategoryGap="28%"
               margin={{ top: 4, right: 8, left: 0, bottom: 0 }}
@@ -72,7 +75,7 @@ export default function ChartCard({ data }) {
               <Bar dataKey="netIncome" name="Net Income" fill={COLOR_NI}  radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
-        </div>
+        </div>}
       </div>
     </div>
   )

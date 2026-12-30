@@ -21,7 +21,7 @@ function CustomTooltip({ active, payload, label }) {
         <div key={p.name} className="flex items-center gap-2 mb-1">
           <span className="w-2 h-2 rounded-full inline-block" style={{ background: p.color }} />
           <span className="text-gray-500">{p.name}:</span>
-          <span className="font-semibold text-gray-800">{p.value}%</span>
+          <span className="font-semibold text-gray-800">{p.value == null ? 'N/A' : `${p.value}%`}</span>
         </div>
       ))}
     </div>
@@ -29,8 +29,9 @@ function CustomTooltip({ active, payload, label }) {
 }
 
 export default function MarginChart({ data }) {
-  const filtered = (data || []).filter(d => d.grossMargin !== 0)
-  if (!filtered.length) return null
+  // Quarters with missing figures stay in, so they show as a gap
+  const rows = data || []
+  if (!rows.some(d => LINES.some(l => d[l.key] != null))) return null
 
   return (
     <div
@@ -49,7 +50,7 @@ export default function MarginChart({ data }) {
         <div style={{ height: 220 }}>
           <ResponsiveContainer width="100%" height={220}>
             <LineChart
-              data={filtered}
+              data={rows}
               margin={{ top: 4, right: 8, left: 0, bottom: 0 }}
             >
               <CartesianGrid strokeDasharray="3 3" stroke="#F3F4F6" vertical={false} />

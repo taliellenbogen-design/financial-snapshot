@@ -56,9 +56,9 @@ export default function StockChart({ data, ticker, currentPrice }) {
             <p className="text-[10px] text-gray-400 mt-0.5">12-month history · {ticker}</p>
           </div>
           <div className="text-right">
-            {currentPrice > 0 && (
-              <p className="text-sm font-bold text-gray-900">${currentPrice.toFixed(2)}</p>
-            )}
+            <p className="text-sm font-bold text-gray-900">
+              {currentPrice == null ? 'N/A' : `$${currentPrice.toFixed(2)}`}
+            </p>
             <p className="text-[11px] font-semibold mt-0.5" style={{ color }}>
               {up ? '+' : ''}{change.toFixed(1)}% past year
             </p>

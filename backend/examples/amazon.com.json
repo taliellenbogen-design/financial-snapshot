@@ -1,0 +1,348 @@
+{
+ "as_of": "2026-12-30",
+ "result": {
+  "company": {
+   "name": "Amazon.com, Inc.",
+   "ticker": "AMZN",
+   "sector": "Consumer Cyclical",
+   "industry": "Internet Retail",
+   "logo": "https://logo.clearbit.com/amazon.com",
+   "website": "https://www.amazon.com",
+   "ceo": "Mr. Andrew R. Jassy",
+   "employees": 1638000,
+   "exchange": "NMS",
+   "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufact"
+  },
+  "metrics": {
+   "revenue": 201944000000.0,
+   "revenue_yoy": 12.1,
+   "net_income": 20685000000.0,
+   "net_income_yoy": -2.4,
+   "gross_margin": 53.2,
+   "net_margin": 10.2,
+   "eps": 12.37,
+   "eps_yoy": null,
+   "free_cash_flow": -34837000000.0,
+   "fcf_yoy": null,
+   "market_cap": 2928630300672.0,
+   "current_price": 270.84,
+   "pe_ratio": 21.9,
+   "ebitda": 183719002112.0,
+   "period": "Q3 2026"
+  },
+  "revenue_trend": [
+   {
+    "period": "Q4 2025",
+    "revenue": 213386000000.0,
+    "netIncome": 21192000000.0,
+    "grossProfit": 103427000000.0
+   },
+   {
+    "period": "Q1 2026",
+    "revenue": 181519000000.0,
+    "netIncome": 30255000000.0,
+    "grossProfit": 94056000000.0
+   },
+   {
+    "period": "Q2 2026",
+    "revenue": null,
+    "netIncome": null,
+    "grossProfit": null
+   },
+   {
+    "period": "Q3 2026",
+    "revenue": 201944000000.0,
+    "netIncome": 20685000000.0,
+    "grossProfit": 107371000000.0
+   }
+  ],
+  "margin_trend": [
+   {
+    "period": "Q2 2025",
+    "grossMargin": 51.8,
+    "operatingMargin": 11.4,
+    "netMargin": 10.8
+   },
+   {
+    "period": "Q3 2025",
+    "grossMargin": 50.8,
+    "operatingMargin": 9.7,
+    "netMargin": 11.8
+   },
+   {
+    "period": "Q4 2025",
+    "grossMargin": 48.5,
+    "operatingMargin": 11.7,
+    "netMargin": 9.9
+   },
+   {
+    "period": "Q1 2026",
+    "grossMargin": 51.8,
+    "operatingMargin": 13.1,
+    "netMargin": 16.7
+   },
+   {
+    "period": "Q2 2026",
+    "grossMargin": null,
+    "operatingMargin": null,
+    "netMargin": null
+   },
+   {
+    "period": "Q3 2026",
+    "grossMargin": 53.2,
+    "operatingMargin": 13.9,
+    "netMargin": 10.2
+   }
+  ],
+  "stock_history": [
+   {
+    "date": "Dec '25",
+    "price": 232.53
+   },
+   {
+    "date": "Jan '26",
+    "price": 241.56
+   },
+   {
+    "date": "Jan '26",
+    "price": 236.65
+   },
+   {
+    "date": "Jan '26",
+    "price": 234.34
+   },
+   {
+    "date": "Jan '26",
+    "price": 241.73
+   },
+   {
+    "date": "Feb '26",
+    "price": 222.69
+   },
+   {
+    "date": "Feb '26",
+    "price": 199.6
+   },
+   {
+    "date": "Feb '26",
+    "price": 210.11
+   },
+   {
+    "date": "Feb '26",
+    "price": 210.0
+   },
+   {
+    "date": "Mar '26",
+    "price": 213.21
+   },
+   {
+    "date": "Mar '26",
+    "price": 207.67
+   },
+   {
+    "date": "Mar '26",
+    "price": 205.37
+   },
+   {
+    "date": "Mar '26",
+    "price": 199.34
+   },
+   {
+    "date": "Apr '26",
+    "price": 212.79
+   },
+   {
+    "date": "Apr '26",
+    "price": 239.89
+   },
+   {
+    "date": "Apr '26",
+    "price": 248.28
+   },
+   {
+    "date": "Apr '26",
+    "price": 261.12
+   },
+   {
+    "date": "May '26",
+    "price": 272.05
+   },
+   {
+    "date": "May '26",
+    "price": 268.99
+   },
+   {
+    "date": "May '26",
+    "price": 264.86
+   },
+   {
+    "date": "May '26",
+    "price": 265.29
+   },
+   {
+    "date": "Jun '26",
+    "price": 256.52
+   },
+   {
+    "date": "Jun '26",
+    "price": 244.19
+   },
+   {
+    "date": "Jun '26",
+    "price": 246.0
+   },
+   {
+    "date": "Jun '26",
+    "price": 234.27
+   },
+   {
+    "date": "Jul '26",
+    "price": 241.7
+   },
+   {
+    "date": "Jul '26",
+    "price": 247.04
+   },
+   {
+    "date": "Jul '26",
+    "price": 249.89
+   },
+   {
+    "date": "Jul '26",
+    "price": 233.66
+   },
+   {
+    "date": "Jul '26",
+    "price": 235.5
+   },
+   {
+    "date": "Aug '26",
+    "price": 272.26
+   },
+   {
+    "date": "Aug '26",
+    "price": 265.13
+   },
+   {
+    "date": "Aug '26",
+    "price": 260.11
+   },
+   {
+    "date": "Aug '26",
+    "price": 256.26
+   },
+   {
+    "date": "Sep '26",
+    "price": 258.9
+   },
+   {
+    "date": "Sep '26",
+    "price": 256.78
+   },
+   {
+    "date": "Sep '26",
+    "price": 253.71
+   },
+   {
+    "date": "Sep '26",
+    "price": 249.67
+   },
+   {
+    "date": "Oct '26",
+    "price": 251.52
+   },
+   {
+    "date": "Oct '26",
+    "price": 262.43
+   },
+   {
+    "date": "Oct '26",
+    "price": 250.0
+   },
+   {
+    "date": "Oct '26",
+    "price": 248.0
+   },
+   {
+    "date": "Oct '26",
+    "price": 240.35
+   },
+   {
+    "date": "Nov '26",
+    "price": 259.3
+   },
+   {
+    "date": "Nov '26",
+    "price": 266.66
+   },
+   {
+    "date": "Nov '26",
+    "price": 246.82
+   },
+   {
+    "date": "Nov '26",
+    "price": 258.74
+   },
+   {
+    "date": "Dec '26",
+    "price": 255.26
+   },
+   {
+    "date": "Dec '26",
+    "price": 253.28
+   },
+   {
+    "date": "Dec '26",
+    "price": 269.62
+   },
+   {
+    "date": "Dec '26",
+    "price": 273.99
+   }
+  ],
+  "highlights": [
+   {
+    "type": "catalyst",
+    "label": "CATALYST",
+    "emoji": "🟢",
+    "title": "Revenue Growing Steadily",
+    "text": "Sales up 12% year-over-year to $202 billion. Amazon is winning more customers and bigger orders than last year."
+   },
+   {
+    "type": "risk",
+    "label": "RISK",
+    "emoji": "🔴",
+    "title": "Profit Dropped Unexpectedly",
+    "text": "Profit fell 2% despite sales growing. Costs are rising faster than revenue, eating into what Amazon keeps."
+   },
+   {
+    "type": "outlook",
+    "label": "OUTLOOK",
+    "emoji": "🔮",
+    "title": "Watch Cost Control Next",
+    "text": "Key question: can Amazon slow spending growth and get profit margins back up? Results next quarter will show if this trend reverses."
+   }
+  ],
+  "sec_insights": {
+   "headline": "Amazon holds $16.5 billion in foreign cash and faces real currency risk daily.",
+   "insights": [
+    {
+     "title": "Currency swings hit hard",
+     "text": "A 10% drop in exchange rates costs Amazon $1.7 billion across foreign holdings."
+    },
+    {
+     "title": "International is 21% of sales",
+     "text": "Foreign exchange alone cut Q3 International revenue by $927 million versus last year."
+    },
+    {
+     "title": "Huge bet on private companies",
+     "text": "Amazon has $298.8 billion in equity investments, mostly in private AI companies."
+    },
+    {
+     "title": "Controls work, but imperfectly",
+     "text": "Amazon's finance controls are solid but cannot catch every error or fraud."
+    }
+   ]
+  }
+ }
+}

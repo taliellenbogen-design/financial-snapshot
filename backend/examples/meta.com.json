@@ -1,0 +1,342 @@
+{
+ "as_of": "2026-12-30",
+ "result": {
+  "company": {
+   "name": "Meta Platforms, Inc.",
+   "ticker": "META",
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information",
+   "logo": "https://logo.clearbit.com/meta.com",
+   "website": "https://www.meta.com",
+   "ceo": "Mr. Mark Elliot Zuckerberg",
+   "employees": 66775,
+   "exchange": "NMS",
+   "description": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates t"
+  },
+  "metrics": {
+   "revenue": 64601000000.0,
+   "revenue_yoy": 26.1,
+   "net_income": 9860000000.0,
+   "net_income_yoy": 264.0,
+   "gross_margin": 79.3,
+   "net_margin": 15.3,
+   "eps": 29.31,
+   "eps_yoy": null,
+   "free_cash_flow": -1157000000.0,
+   "fcf_yoy": null,
+   "market_cap": 1792998637568.0,
+   "current_price": 701.33,
+   "pe_ratio": 23.9,
+   "ebitda": 116190003200.0,
+   "period": "Q3 2026"
+  },
+  "revenue_trend": [
+   {
+    "period": "Q4 2025",
+    "revenue": 59893000000.0,
+    "netIncome": 22768000000.0,
+    "grossProfit": 48987000000.0
+   },
+   {
+    "period": "Q1 2026",
+    "revenue": 56311000000.0,
+    "netIncome": 26773000000.0,
+    "grossProfit": 46093000000.0
+   },
+   {
+    "period": "Q2 2026",
+    "revenue": 60801000000.0,
+    "netIncome": 15848000000.0,
+    "grossProfit": 49471000000.0
+   },
+   {
+    "period": "Q3 2026",
+    "revenue": 64601000000.0,
+    "netIncome": 9860000000.0,
+    "grossProfit": 51232000000.0
+   }
+  ],
+  "margin_trend": [
+   {
+    "period": "Q3 2025",
+    "grossMargin": 82.0,
+    "operatingMargin": 40.1,
+    "netMargin": 5.3
+   },
+   {
+    "period": "Q4 2025",
+    "grossMargin": 81.8,
+    "operatingMargin": 41.3,
+    "netMargin": 38.0
+   },
+   {
+    "period": "Q1 2026",
+    "grossMargin": 81.9,
+    "operatingMargin": 40.6,
+    "netMargin": 47.5
+   },
+   {
+    "period": "Q2 2026",
+    "grossMargin": 81.4,
+    "operatingMargin": 30.9,
+    "netMargin": 26.1
+   },
+   {
+    "period": "Q3 2026",
+    "grossMargin": 79.3,
+    "operatingMargin": 20.1,
+    "netMargin": 15.3
+   }
+  ],
+  "stock_history": [
+   {
+    "date": "Dec '25",
+    "price": 663.73
+   },
+   {
+    "date": "Jan '26",
+    "price": 646.53
+   },
+   {
+    "date": "Jan '26",
+    "price": 613.47
+   },
+   {
+    "date": "Jan '26",
+    "price": 645.47
+   },
+   {
+    "date": "Jan '26",
+    "price": 735.85
+   },
+   {
+    "date": "Feb '26",
+    "price": 667.98
+   },
+   {
+    "date": "Feb '26",
+    "price": 647.65
+   },
+   {
+    "date": "Feb '26",
+    "price": 653.48
+   },
+   {
+    "date": "Feb '26",
+    "price": 646.02
+   },
+   {
+    "date": "Mar '26",
+    "price": 642.71
+   },
+   {
+    "date": "Mar '26",
+    "price": 611.67
+   },
+   {
+    "date": "Mar '26",
+    "price": 592.19
+   },
+   {
+    "date": "Mar '26",
+    "price": 524.42
+   },
+   {
+    "date": "Apr '26",
+    "price": 571.6
+   },
+   {
+    "date": "Apr '26",
+    "price": 632.96
+   },
+   {
+    "date": "Apr '26",
+    "price": 669.25
+   },
+   {
+    "date": "Apr '26",
+    "price": 676.94
+   },
+   {
+    "date": "May '26",
+    "price": 608.9
+   },
+   {
+    "date": "May '26",
+    "price": 597.38
+   },
+   {
+    "date": "May '26",
+    "price": 609.7
+   },
+   {
+    "date": "May '26",
+    "price": 610.82
+   },
+   {
+    "date": "Jun '26",
+    "price": 596.15
+   },
+   {
+    "date": "Jun '26",
+    "price": 583.14
+   },
+   {
+    "date": "Jun '26",
+    "price": 599.28
+   },
+   {
+    "date": "Jun '26",
+    "price": 556.8
+   },
+   {
+    "date": "Jul '26",
+    "price": 611.96
+   },
+   {
+    "date": "Jul '26",
+    "price": 630.5
+   },
+   {
+    "date": "Jul '26",
+    "price": 663.51
+   },
+   {
+    "date": "Jul '26",
+    "price": 605.16
+   },
+   {
+    "date": "Jul '26",
+    "price": 538.19
+   },
+   {
+    "date": "Aug '26",
+    "price": 588.98
+   },
+   {
+    "date": "Aug '26",
+    "price": 594.05
+   },
+   {
+    "date": "Aug '26",
+    "price": 544.98
+   },
+   {
+    "date": "Aug '26",
+    "price": 570.21
+   },
+   {
+    "date": "Sep '26",
+    "price": 609.73
+   },
+   {
+    "date": "Sep '26",
+    "price": 647.02
+   },
+   {
+    "date": "Sep '26",
+    "price": 664.72
+   },
+   {
+    "date": "Sep '26",
+    "price": 751.09
+   },
+   {
+    "date": "Oct '26",
+    "price": 727.52
+   },
+   {
+    "date": "Oct '26",
+    "price": 718.12
+   },
+   {
+    "date": "Oct '26",
+    "price": 708.79
+   },
+   {
+    "date": "Oct '26",
+    "price": 642.13
+   },
+   {
+    "date": "Oct '26",
+    "price": 614.52
+   },
+   {
+    "date": "Nov '26",
+    "price": 609.68
+   },
+   {
+    "date": "Nov '26",
+    "price": 641.2
+   },
+   {
+    "date": "Nov '26",
+    "price": 560.41
+   },
+   {
+    "date": "Nov '26",
+    "price": 632.99
+   },
+   {
+    "date": "Dec '26",
+    "price": 650.1
+   },
+   {
+    "date": "Dec '26",
+    "price": 659.14
+   },
+   {
+    "date": "Dec '26",
+    "price": 722.49
+   },
+   {
+    "date": "Dec '26",
+    "price": 722.07
+   }
+  ],
+  "highlights": [
+   {
+    "type": "catalyst",
+    "label": "CATALYST",
+    "emoji": "🟢",
+    "title": "Revenue momentum strong",
+    "text": "Sales up 26% year-over-year and growing each quarter. Business is clearly expanding."
+   },
+   {
+    "type": "risk",
+    "label": "RISK",
+    "emoji": "🔴",
+    "title": "Profits fell sharply",
+    "text": "Net income dropped 38% from last quarter despite higher sales. Costs are rising faster than revenue."
+   },
+   {
+    "type": "outlook",
+    "label": "OUTLOOK",
+    "emoji": "🔮",
+    "title": "Watch profit margins",
+    "text": "Sales are growing but profits are shrinking. Need to see if the company can control costs going forward."
+   }
+  ],
+  "sec_insights": {
+   "headline": "Meta is spending heavily on equipment while cash dropped significantly this quarter.",
+   "insights": [
+    {
+     "title": "Big Equipment Investment",
+     "text": "Property and equipment jumped from $176,400 million to $253,222 million in nine months."
+    },
+    {
+     "title": "Cash Position Declined",
+     "text": "Cash dropped from $35,873 million to $11,222 million between year-end and September 30."
+    },
+    {
+     "title": "Debt Growing Faster",
+     "text": "Long-term debt rose from $58,744 million to $80,922 million in the same period."
+    },
+    {
+     "title": "User Measurement Challenges",
+     "text": "Meta estimates less than 5% of daily active people are violating accounts or bots."
+    }
+   ]
+  }
+ }
+}

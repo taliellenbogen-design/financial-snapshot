@@ -1,0 +1,331 @@
+{
+ "as_of": "2026-12-30",
+ "result": {
+  "company": {
+   "name": "NVIDIA Corporation",
+   "ticker": "NVDA",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "logo": "https://logo.clearbit.com/nvidia.com",
+   "website": "https://www.nvidia.com",
+   "ceo": "Mr. Jen-Hsun  Huang",
+   "employees": 42000,
+   "exchange": "NMS",
+   "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and n"
+  },
+  "metrics": {
+   "revenue": 96221000000.0,
+   "revenue_yoy": 105.9,
+   "net_income": 59688000000.0,
+   "net_income_yoy": 125.9,
+   "gross_margin": 75.0,
+   "net_margin": 62.0,
+   "eps": 9.31,
+   "eps_yoy": null,
+   "free_cash_flow": 21400000000.0,
+   "fcf_yoy": null,
+   "market_cap": 3262319951872.0,
+   "current_price": 135.93,
+   "pe_ratio": 14.6,
+   "ebitda": 243280003072.0,
+   "period": "Q3 2026"
+  },
+  "revenue_trend": [
+   {
+    "period": "Q4 2025",
+    "revenue": 57006000000.0,
+    "netIncome": 31910000000.0,
+    "grossProfit": 41849000000.0
+   },
+   {
+    "period": "Q1 2026",
+    "revenue": 68127000000.0,
+    "netIncome": 42960000000.0,
+    "grossProfit": 51093000000.0
+   },
+   {
+    "period": "Q2 2026",
+    "revenue": 81615000000.0,
+    "netIncome": 58321000000.0,
+    "grossProfit": 61157000000.0
+   },
+   {
+    "period": "Q3 2026",
+    "revenue": 96221000000.0,
+    "netIncome": 59688000000.0,
+    "grossProfit": 72142000000.0
+   }
+  ],
+  "margin_trend": [
+   {
+    "period": "Q3 2025",
+    "grossMargin": 72.4,
+    "operatingMargin": 60.8,
+    "netMargin": 56.5
+   },
+   {
+    "period": "Q4 2025",
+    "grossMargin": 73.4,
+    "operatingMargin": 63.2,
+    "netMargin": 56.0
+   },
+   {
+    "period": "Q1 2026",
+    "grossMargin": 75.0,
+    "operatingMargin": 65.0,
+    "netMargin": 63.1
+   },
+   {
+    "period": "Q2 2026",
+    "grossMargin": 74.9,
+    "operatingMargin": 65.6,
+    "netMargin": 71.5
+   },
+   {
+    "period": "Q3 2026",
+    "grossMargin": 75.0,
+    "operatingMargin": 66.2,
+    "netMargin": 62.0
+   }
+  ],
+  "stock_history": [
+   {
+    "date": "Dec '25",
+    "price": 186.8
+   },
+   {
+    "date": "Jan '26",
+    "price": 188.37
+   },
+   {
+    "date": "Jan '26",
+    "price": 182.42
+   },
+   {
+    "date": "Jan '26",
+    "price": 184.11
+   },
+   {
+    "date": "Jan '26",
+    "price": 191.75
+   },
+   {
+    "date": "Feb '26",
+    "price": 171.21
+   },
+   {
+    "date": "Feb '26",
+    "price": 186.21
+   },
+   {
+    "date": "Feb '26",
+    "price": 189.07
+   },
+   {
+    "date": "Feb '26",
+    "price": 176.49
+   },
+   {
+    "date": "Mar '26",
+    "price": 177.12
+   },
+   {
+    "date": "Mar '26",
+    "price": 179.55
+   },
+   {
+    "date": "Mar '26",
+    "price": 172.03
+   },
+   {
+    "date": "Mar '26",
+    "price": 166.87
+   },
+   {
+    "date": "Apr '26",
+    "price": 176.95
+   },
+   {
+    "date": "Apr '26",
+    "price": 188.58
+   },
+   {
+    "date": "Apr '26",
+    "price": 201.28
+   },
+   {
+    "date": "Apr '26",
+    "price": 215.77
+   },
+   {
+    "date": "May '26",
+    "price": 197.71
+   },
+   {
+    "date": "May '26",
+    "price": 218.59
+   },
+   {
+    "date": "May '26",
+    "price": 221.46
+   },
+   {
+    "date": "May '26",
+    "price": 214.03
+   },
+   {
+    "date": "Jun '26",
+    "price": 221.96
+   },
+   {
+    "date": "Jun '26",
+    "price": 207.63
+   },
+   {
+    "date": "Jun '26",
+    "price": 206.85
+   },
+   {
+    "date": "Jun '26",
+    "price": 198.46
+   },
+   {
+    "date": "Jul '26",
+    "price": 197.04
+   },
+   {
+    "date": "Jul '26",
+    "price": 202.23
+   },
+   {
+    "date": "Jul '26",
+    "price": 206.84
+   },
+   {
+    "date": "Jul '26",
+    "price": 208.19
+   },
+   {
+    "date": "Jul '26",
+    "price": 194.51
+   },
+   {
+    "date": "Aug '26",
+    "price": 218.4
+   },
+   {
+    "date": "Aug '26",
+    "price": 224.69
+   },
+   {
+    "date": "Aug '26",
+    "price": 216.26
+   },
+   {
+    "date": "Aug '26",
+    "price": 227.36
+   },
+   {
+    "date": "Sep '26",
+    "price": 227.83
+   },
+   {
+    "date": "Sep '26",
+    "price": 217.94
+   },
+   {
+    "date": "Sep '26",
+    "price": 221.92
+   },
+   {
+    "date": "Sep '26",
+    "price": 224.71
+   },
+   {
+    "date": "Oct '26",
+    "price": 233.58
+   },
+   {
+    "date": "Oct '26",
+    "price": 228.91
+   },
+   {
+    "date": "Oct '26",
+    "price": 213.79
+   },
+   {
+    "date": "Oct '26",
+    "price": 210.62
+   },
+   {
+    "date": "Oct '26",
+    "price": 204.31
+   },
+   {
+    "date": "Nov '26",
+    "price": 186.34
+   },
+   {
+    "date": "Nov '26",
+    "price": 162.59
+   },
+   {
+    "date": "Nov '26",
+    "price": 125.33
+   },
+   {
+    "date": "Nov '26",
+    "price": 152.31
+   },
+   {
+    "date": "Dec '26",
+    "price": 130.87
+   },
+   {
+    "date": "Dec '26",
+    "price": 123.62
+   },
+   {
+    "date": "Dec '26",
+    "price": 141.44
+   },
+   {
+    "date": "Dec '26",
+    "price": 140.11
+   }
+  ],
+  "highlights": [
+   {
+    "type": "risk",
+    "label": "RISK",
+    "emoji": "🔴",
+    "title": "Profit growth slowing",
+    "text": "Profit barely grew 2% last quarter while revenue jumped 18%. Company may be facing cost pressure or competition."
+   },
+   {
+    "type": "outlook",
+    "label": "OUTLOOK",
+    "emoji": "🔮",
+    "title": "Watch the profit trend",
+    "text": "Next quarter matters: if profit growth stays weak while sales stay strong, margins are shrinking — a red flag."
+   }
+  ],
+  "sec_insights": {
+   "headline": "NVIDIA revenue doubled in nine months to $293.681 billion.",
+   "insights": [
+    {
+     "title": "Sales Outpacing Costs",
+     "text": "Revenue grew 98% but gross profit grew 115% — costs stayed flat relative to sales."
+    },
+    {
+     "title": "Cash Pile Building",
+     "text": "Cash on hand jumped from $10.605 billion to $29.089 billion in nine months."
+    },
+    {
+     "title": "More Debt but More Runway",
+     "text": "Long-term debt rose to $32.371 billion, but operating cash flow was $122.675 billion."
+    }
+   ]
+  }
+ }
+}

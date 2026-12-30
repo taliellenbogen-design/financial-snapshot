@@ -4,7 +4,7 @@ import Tooltip from './Tooltip'
 const KPI = [
   { key: 'revenue',     yoyKey: 'revenue_yoy',    label: 'Revenue',      tip: null },
   { key: 'net_income',  yoyKey: 'net_income_yoy', label: 'Net Income',   tip: 'Total profit after all expenses and taxes.' },
-  { key: 'gross_margin', yoyKey: null,            label: 'Gross Margin', tip: 'Revenue left after production costs. Higher = more efficient / stronger pricing power.', format: v => `${(v ?? 0).toFixed(1)}%` },
+  { key: 'gross_margin', yoyKey: null,            label: 'Gross Margin', tip: 'Revenue left after production costs. Higher = more efficient / stronger pricing power.', format: v => (v == null ? 'N/A' : `${v.toFixed(1)}%`) },
   { key: 'market_cap',  yoyKey: null,             label: 'Market Cap',   tip: 'Total value of all the company\'s shares combined — the "price tag" of the entire company.' },
 ]
 
@@ -55,7 +55,7 @@ export default function CompanyCard({ company, metrics }) {
           {KPI.map(({ key, yoyKey, label, tip, format }) => {
             const val    = metrics[key]
             const change = metrics[yoyKey]
-            const display = format ? format(val ?? 0) : formatCurrency(val)
+            const display = format ? format(val) : formatCurrency(val)
             const yoyStr  = formatYoY(change)
             return (
               <div key={key} className="bg-white/5 hover:bg-white/8 transition-colors rounded-xl p-3">

@@ -1,0 +1,342 @@
+{
+ "as_of": "2026-12-30",
+ "result": {
+  "company": {
+   "name": "Apple Inc.",
+   "ticker": "AAPL",
+   "sector": "Technology",
+   "industry": "Consumer Electronics",
+   "logo": "https://logo.clearbit.com/apple.com",
+   "website": "https://www.apple.com",
+   "ceo": "Mr. John  Ternus",
+   "employees": 167000,
+   "exchange": "NMS",
+   "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch,"
+  },
+  "metrics": {
+   "revenue": 114477000000.0,
+   "revenue_yoy": 11.7,
+   "net_income": 30711000000.0,
+   "net_income_yoy": 11.8,
+   "gross_margin": 47.9,
+   "net_margin": 26.8,
+   "eps": 8.98,
+   "eps_yoy": null,
+   "free_cash_flow": 25859000000.0,
+   "fcf_yoy": null,
+   "market_cap": 4918053699584.0,
+   "current_price": 338.44,
+   "pe_ratio": 37.7,
+   "ebitda": 171486003200.0,
+   "period": "Q3 2026"
+  },
+  "revenue_trend": [
+   {
+    "period": "Q4 2025",
+    "revenue": 143756000000.0,
+    "netIncome": 42097000000.0,
+    "grossProfit": 69231000000.0
+   },
+   {
+    "period": "Q1 2026",
+    "revenue": 111184000000.0,
+    "netIncome": 29578000000.0,
+    "grossProfit": 54781000000.0
+   },
+   {
+    "period": "Q2 2026",
+    "revenue": 109417000000.0,
+    "netIncome": 29789000000.0,
+    "grossProfit": 54770000000.0
+   },
+   {
+    "period": "Q3 2026",
+    "revenue": 114477000000.0,
+    "netIncome": 30711000000.0,
+    "grossProfit": 54820000000.0
+   }
+  ],
+  "margin_trend": [
+   {
+    "period": "Q3 2025",
+    "grossMargin": 47.2,
+    "operatingMargin": 31.6,
+    "netMargin": 26.8
+   },
+   {
+    "period": "Q4 2025",
+    "grossMargin": 48.2,
+    "operatingMargin": 35.4,
+    "netMargin": 29.3
+   },
+   {
+    "period": "Q1 2026",
+    "grossMargin": 49.3,
+    "operatingMargin": 32.3,
+    "netMargin": 26.6
+   },
+   {
+    "period": "Q2 2026",
+    "grossMargin": 50.1,
+    "operatingMargin": 32.6,
+    "netMargin": 27.2
+   },
+   {
+    "period": "Q3 2026",
+    "grossMargin": 47.9,
+    "operatingMargin": 31.1,
+    "netMargin": 26.8
+   }
+  ],
+  "stock_history": [
+   {
+    "date": "Dec '25",
+    "price": 272.13
+   },
+   {
+    "date": "Jan '26",
+    "price": 259.43
+   },
+   {
+    "date": "Jan '26",
+    "price": 259.06
+   },
+   {
+    "date": "Jan '26",
+    "price": 247.49
+   },
+   {
+    "date": "Jan '26",
+    "price": 257.38
+   },
+   {
+    "date": "Feb '26",
+    "price": 274.95
+   },
+   {
+    "date": "Feb '26",
+    "price": 261.07
+   },
+   {
+    "date": "Feb '26",
+    "price": 263.91
+   },
+   {
+    "date": "Feb '26",
+    "price": 263.51
+   },
+   {
+    "date": "Mar '26",
+    "price": 256.81
+   },
+   {
+    "date": "Mar '26",
+    "price": 249.48
+   },
+   {
+    "date": "Mar '26",
+    "price": 247.36
+   },
+   {
+    "date": "Mar '26",
+    "price": 248.17
+   },
+   {
+    "date": "Apr '26",
+    "price": 258.2
+   },
+   {
+    "date": "Apr '26",
+    "price": 258.54
+   },
+   {
+    "date": "Apr '26",
+    "price": 272.36
+   },
+   {
+    "date": "Apr '26",
+    "price": 266.93
+   },
+   {
+    "date": "May '26",
+    "price": 276.13
+   },
+   {
+    "date": "May '26",
+    "price": 292.21
+   },
+   {
+    "date": "May '26",
+    "price": 297.36
+   },
+   {
+    "date": "May '26",
+    "price": 307.83
+   },
+   {
+    "date": "Jun '26",
+    "price": 314.69
+   },
+   {
+    "date": "Jun '26",
+    "price": 290.08
+   },
+   {
+    "date": "Jun '26",
+    "price": 298.76
+   },
+   {
+    "date": "Jun '26",
+    "price": 292.61
+   },
+   {
+    "date": "Jul '26",
+    "price": 293.9
+   },
+   {
+    "date": "Jul '26",
+    "price": 315.71
+   },
+   {
+    "date": "Jul '26",
+    "price": 332.72
+   },
+   {
+    "date": "Jul '26",
+    "price": 321.14
+   },
+   {
+    "date": "Jul '26",
+    "price": 332.89
+   },
+   {
+    "date": "Aug '26",
+    "price": 311.9
+   },
+   {
+    "date": "Aug '26",
+    "price": 305.03
+   },
+   {
+    "date": "Aug '26",
+    "price": 311.06
+   },
+   {
+    "date": "Aug '26",
+    "price": 314.34
+   },
+   {
+    "date": "Sep '26",
+    "price": 327.96
+   },
+   {
+    "date": "Sep '26",
+    "price": 332.02
+   },
+   {
+    "date": "Sep '26",
+    "price": 335.87
+   },
+   {
+    "date": "Sep '26",
+    "price": 340.81
+   },
+   {
+    "date": "Oct '26",
+    "price": 333.44
+   },
+   {
+    "date": "Oct '26",
+    "price": 336.38
+   },
+   {
+    "date": "Oct '26",
+    "price": 343.2
+   },
+   {
+    "date": "Oct '26",
+    "price": 347.47
+   },
+   {
+    "date": "Oct '26",
+    "price": 344.37
+   },
+   {
+    "date": "Nov '26",
+    "price": 342.11
+   },
+   {
+    "date": "Nov '26",
+    "price": 356.27
+   },
+   {
+    "date": "Nov '26",
+    "price": 342.56
+   },
+   {
+    "date": "Nov '26",
+    "price": 354.0
+   },
+   {
+    "date": "Dec '26",
+    "price": 349.46
+   },
+   {
+    "date": "Dec '26",
+    "price": 332.67
+   },
+   {
+    "date": "Dec '26",
+    "price": 342.01
+   },
+   {
+    "date": "Dec '26",
+    "price": 343.4
+   }
+  ],
+  "highlights": [
+   {
+    "type": "catalyst",
+    "label": "CATALYST",
+    "emoji": "🟢",
+    "title": "Sales growing steady",
+    "text": "Revenue up 11.7% year-over-year and climbing each quarter. Profit growing at the same pace."
+   },
+   {
+    "type": "risk",
+    "label": "RISK",
+    "emoji": "🔴",
+    "title": "Stock price is steep",
+    "text": "Investors are paying $37.70 for every dollar Apple earns. That's a big bet on continued growth."
+   },
+   {
+    "type": "outlook",
+    "label": "OUTLOOK",
+    "emoji": "🔮",
+    "title": "Watch the momentum",
+    "text": "Sales bounced back this quarter after two flat ones. Keep an eye on whether this trend holds."
+   }
+  ],
+  "sec_insights": {
+   "headline": "Apple sales jumped 16% but tariffs and supply costs are creating real pressure ahead.",
+   "insights": [
+    {
+     "title": "iPhone Driving Growth",
+     "text": "iPhone sales grew 22% in nine months, with Pro models leading — this is Apple's main sales engine."
+    },
+    {
+     "title": "Tariff Refunds Help Margins",
+     "text": "Products gross margin jumped from 34.5% to 40.1% partly because Apple received tariff refunds back."
+    },
+    {
+     "title": "Component Costs Rising",
+     "text": "Apple says supply constraints and higher component costs are intensifying and may hurt revenue soon."
+    },
+    {
+     "title": "R&D Spending Accelerates",
+     "text": "Research and development jumped 33% — Apple is investing heavily, likely on AI and new products."
+    }
+   ]
+  }
+ }
+}

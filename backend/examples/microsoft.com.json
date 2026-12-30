@@ -1,0 +1,322 @@
+{
+ "as_of": "2026-12-30",
+ "result": {
+  "company": {
+   "name": "Microsoft Corporation",
+   "ticker": "MSFT",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "logo": "https://logo.clearbit.com/microsoft.com",
+   "website": "https://www.microsoft.com",
+   "ceo": "Mr. Satya  Nadella",
+   "employees": 223000,
+   "exchange": "NMS",
+   "description": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tool"
+  },
+  "metrics": {
+   "revenue": 92279000000.0,
+   "revenue_yoy": 18.8,
+   "net_income": 36629000000.0,
+   "net_income_yoy": 32.0,
+   "gross_margin": 67.8,
+   "net_margin": 39.7,
+   "eps": 19.16,
+   "eps_yoy": null,
+   "free_cash_flow": 18633000000.0,
+   "fcf_yoy": null,
+   "market_cap": 3409217323008.0,
+   "current_price": 459.13,
+   "pe_ratio": 24.0,
+   "ebitda": 205690994688.0,
+   "period": "Q3 2026"
+  },
+  "revenue_trend": [
+   {
+    "period": "Q4 2025",
+    "revenue": 81273000000.0,
+    "netIncome": 38458000000.0,
+    "grossProfit": 55295000000.0
+   },
+   {
+    "period": "Q1 2026",
+    "revenue": 82886000000.0,
+    "netIncome": 31778000000.0,
+    "grossProfit": 56058000000.0
+   },
+   {
+    "period": "Q2 2026",
+    "revenue": 90007000000.0,
+    "netIncome": 35766000000.0,
+    "grossProfit": 60482000000.0
+   },
+   {
+    "period": "Q3 2026",
+    "revenue": 92279000000.0,
+    "netIncome": 36629000000.0,
+    "grossProfit": 62559000000.0
+   }
+  ],
+  "margin_trend": [
+   {
+    "period": "Q3 2025",
+    "grossMargin": 69.0,
+    "operatingMargin": 48.9,
+    "netMargin": 35.7
+   },
+   {
+    "period": "Q4 2025",
+    "grossMargin": 68.0,
+    "operatingMargin": 47.1,
+    "netMargin": 47.3
+   },
+   {
+    "period": "Q1 2026",
+    "grossMargin": 67.6,
+    "operatingMargin": 46.3,
+    "netMargin": 38.3
+   },
+   {
+    "period": "Q2 2026",
+    "grossMargin": 67.2,
+    "operatingMargin": 45.1,
+    "netMargin": 39.7
+   },
+   {
+    "period": "Q3 2026",
+    "grossMargin": 67.8,
+    "operatingMargin": 49.8,
+    "netMargin": 39.7
+   }
+  ],
+  "stock_history": [
+   {
+    "date": "Dec '25",
+    "price": 483.47
+   },
+   {
+    "date": "Jan '26",
+    "price": 479.5
+   },
+   {
+    "date": "Jan '26",
+    "price": 455.6
+   },
+   {
+    "date": "Jan '26",
+    "price": 447.43
+   },
+   {
+    "date": "Jan '26",
+    "price": 429.94
+   },
+   {
+    "date": "Feb '26",
+    "price": 390.43
+   },
+   {
+    "date": "Feb '26",
+    "price": 398.54
+   },
+   {
+    "date": "Feb '26",
+    "price": 394.86
+   },
+   {
+    "date": "Feb '26",
+    "price": 390.4
+   },
+   {
+    "date": "Mar '26",
+    "price": 406.52
+   },
+   {
+    "date": "Mar '26",
+    "price": 393.19
+   },
+   {
+    "date": "Mar '26",
+    "price": 379.6
+   },
+   {
+    "date": "Mar '26",
+    "price": 354.64
+   },
+   {
+    "date": "Apr '26",
+    "price": 370.66
+   },
+   {
+    "date": "Apr '26",
+    "price": 382.08
+   },
+   {
+    "date": "Apr '26",
+    "price": 415.58
+   },
+   {
+    "date": "Apr '26",
+    "price": 422.29
+   },
+   {
+    "date": "May '26",
+    "price": 411.16
+   },
+   {
+    "date": "May '26",
+    "price": 410.2
+   },
+   {
+    "date": "May '26",
+    "price": 421.02
+   },
+   {
+    "date": "May '26",
+    "price": 414.45
+   },
+   {
+    "date": "Jun '26",
+    "price": 439.63
+   },
+   {
+    "date": "Jun '26",
+    "price": 401.88
+   },
+   {
+    "date": "Jun '26",
+    "price": 392.33
+   },
+   {
+    "date": "Jun '26",
+    "price": 364.07
+   },
+   {
+    "date": "Jul '26",
+    "price": 382.82
+   },
+   {
+    "date": "Jul '26",
+    "price": 382.9
+   },
+   {
+    "date": "Jul '26",
+    "price": 399.57
+   },
+   {
+    "date": "Jul '26",
+    "price": 380.13
+   },
+   {
+    "date": "Jul '26",
+    "price": 449.38
+   },
+   {
+    "date": "Aug '26",
+    "price": 497.96
+   },
+   {
+    "date": "Aug '26",
+    "price": 494.99
+   },
+   {
+    "date": "Aug '26",
+    "price": 480.22
+   },
+   {
+    "date": "Aug '26",
+    "price": 504.09
+   },
+   {
+    "date": "Sep '26",
+    "price": 509.14
+   },
+   {
+    "date": "Sep '26",
+    "price": 494.67
+   },
+   {
+    "date": "Sep '26",
+    "price": 492.83
+   },
+   {
+    "date": "Sep '26",
+    "price": 515.17
+   },
+   {
+    "date": "Oct '26",
+    "price": 516.53
+   },
+   {
+    "date": "Oct '26",
+    "price": 534.04
+   },
+   {
+    "date": "Oct '26",
+    "price": 528.03
+   },
+   {
+    "date": "Oct '26",
+    "price": 523.5
+   },
+   {
+    "date": "Oct '26",
+    "price": 520.9
+   },
+   {
+    "date": "Nov '26",
+    "price": 529.59
+   },
+   {
+    "date": "Nov '26",
+    "price": 522.87
+   },
+   {
+    "date": "Nov '26",
+    "price": 484.52
+   },
+   {
+    "date": "Nov '26",
+    "price": 487.2
+   },
+   {
+    "date": "Dec '26",
+    "price": 458.57
+   },
+   {
+    "date": "Dec '26",
+    "price": 428.19
+   },
+   {
+    "date": "Dec '26",
+    "price": 458.76
+   },
+   {
+    "date": "Dec '26",
+    "price": 461.84
+   }
+  ],
+  "highlights": [
+   {
+    "type": "catalyst",
+    "label": "CATALYST",
+    "emoji": "🟢",
+    "title": "Profit growing faster than sales",
+    "text": "Net income jumped 32% year-over-year while revenue grew 19%. Microsoft is making more money from each dollar it brings in."
+   },
+   {
+    "type": "risk",
+    "label": "RISK",
+    "emoji": "🔴",
+    "title": "Stock price already high",
+    "text": "At 24× earnings, investors are paying a premium bet. If growth slows, the stock could fall hard from current levels."
+   },
+   {
+    "type": "outlook",
+    "label": "OUTLOOK",
+    "emoji": "🔮",
+    "title": "Watch quarterly momentum",
+    "text": "Revenue and profit both grew 2–3% last quarter. Keep an eye on whether this steady pace holds or accelerates."
+   }
+  ],
+  "sec_insights": null
+ }
+}

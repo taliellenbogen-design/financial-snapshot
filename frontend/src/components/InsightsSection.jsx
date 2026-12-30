@@ -6,7 +6,8 @@ export default function InsightsSection({ insights }) {
   if (!insights) return null
 
   const { headline, insights: points = [] } = insights
-  if (!headline && !points.length) return null
+  if (!points.length) return null
+  const cols = { 1: '', 2: 'sm:grid-cols-2', 3: 'sm:grid-cols-3' }[points.length] ?? 'sm:grid-cols-2 lg:grid-cols-4'
 
   return (
     <div
@@ -30,7 +31,7 @@ export default function InsightsSection({ insights }) {
         </div>
 
         {/* 4 bullets in one row on desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-3">
+        <div className={`grid grid-cols-1 ${cols} gap-x-6 gap-y-3`}>
           {points.map((point, i) => (
             <div key={i} className="flex items-start gap-2">
               <div
